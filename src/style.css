@@ -1,0 +1,266 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Nunito', sans-serif;
+  color: #493b4b;
+  background: #fff8fb;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: linear-gradient(145deg, #fff5fa, #f4f0ff, #effaf2);
+}
+
+button, input {
+  font: inherit;
+}
+
+.app {
+  max-width: 520px;
+  min-height: 100vh;
+  margin: auto;
+  padding-bottom: 95px;
+  background: rgba(255,255,255,.72);
+  box-shadow: 0 0 35px #c9b4d322;
+}
+
+header {
+  padding: 30px 22px 28px;
+  color: white;
+  background: linear-gradient(130deg, #d979a7, #a98bd6 55%, #84bfa1);
+  border-radius: 0 0 30px 30px;
+}
+
+.brand {
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: .3px;
+}
+
+.date {
+  margin-top: 15px;
+  font-size: 13px;
+  opacity: .95;
+  text-transform: capitalize;
+}
+
+header p {
+  margin-bottom: 0;
+  font-size: 14px;
+}
+
+main {
+  padding: 20px 17px;
+}
+
+h2 {
+  font-size: 21px;
+  margin: 8px 0;
+  color: #76516f;
+}
+
+h3 {
+  font-size: 16px;
+  color: #815c82;
+}
+
+.muted {
+  color: #9b899a;
+  font-size: 13px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 16px 5px;
+  background: white;
+  border-radius: 17px;
+  box-shadow: 0 4px 15px #d8b8ce30;
+}
+
+.stats strong {
+  font-size: 25px;
+  color: #bc79a5;
+}
+
+.stats span {
+  font-size: 11px;
+  color: #88758b;
+}
+
+.welcome, .section {
+  background: white;
+  padding: 18px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 16px #d9c2d329;
+}
+
+.welcome p {
+  font-size: 13px;
+  color: #766a79;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border: 1px solid #eedce9;
+  border-radius: 13px;
+  background: #fffafd;
+  color: #493b4b;
+  outline: none;
+}
+
+input:focus {
+  border-color: #bd88b7;
+  box-shadow: 0 0 0 3px #bd88b71c;
+}
+
+.add {
+  width: 100%;
+  border: none;
+  border-radius: 13px;
+  padding: 13px;
+  color: white;
+  font-weight: 800;
+  background: linear-gradient(110deg, #d57ba8, #a78bd2);
+  margin: 5px 0 15px;
+  cursor: pointer;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 13px 9px;
+  margin: 9px 0;
+  border-radius: 13px;
+  background: #fff7fb;
+  border: 1px solid #f4e6ef;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.item-info strong {
+  font-size: 14px;
+}
+
+.item-info small {
+  color: #99869b;
+  font-size: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.actions button {
+  width: 30px;
+  height: 32px;
+  border: none;
+  border-radius: 9px;
+  background: #f0e5f4;
+  color: #805d87;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.actions button:last-child {
+  background: #ffe8ee;
+  color: #d36d8a;
+}
+
+.note {
+  color: #9b8498;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 520px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2px;
+  padding: 10px 3px max(12px, env(safe-area-inset-bottom));
+  background: #ffffffed;
+  border-top: 1px solid #f0e3ee;
+  box-shadow: 0 -5px 20px #c9b4d322;
+  z-index: 10;
+}
+
+nav button {
+  border: none;
+  background: transparent;
+  color: #a18da2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 0;
+  cursor: pointer;
+}
+
+nav button span {
+  font-size: 20px;
+}
+
+nav button small {
+  font-size: 9px;
+}
+
+nav button.active {
+  color: #bd70a3;
+  font-weight: 800;
+}
+
+footer {
+  text-align: center;
+  padding: 12px;
+  color: #aa91a8;
+  font-size: 11px;
+}
+
+@media (min-width: 600px) {
+  .app {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 25px;
+    overflow: hidden;
+  }
+
+  nav {
+    border-radius: 15px 15px 0 0;
+  }
+}
